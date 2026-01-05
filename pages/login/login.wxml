@@ -1,0 +1,26 @@
+<!-- pages/login/login.wxml -->
+<view class="container">
+    <view class="header">
+        <text class="title">Xavier技术</text>
+    </view>
+    <van-cell-group>
+        <van-field
+            label="账号"
+            placeholder="请输入账号"
+            type="text"
+            model:value="{{username}}"
+            required
+            clearable
+        />
+        <van-field
+            label="密码"
+            placeholder="请输入密码"
+            type="password"
+            model:value="{{password}}"
+            required
+            clearable
+        />
+    </van-cell-group>
+    <!-- 登录按钮 -->
+    <van-button bind:tap="handleSubmit" class="login-btn" hairline color="#007aff">登录</van-button>
+</view>
